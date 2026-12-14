@@ -18,7 +18,7 @@ permalink: /about/interns
 
 Every year we give interns an opportunity to work with the KITAB team, and gain experience using the OpenITI corpus and digital methods. Look out for blog posts advertising internships in the future. 
 
-### Hussain Hashim Dallal (2024)
+### Hussain Hashim Dalal (2024)
 
 ![Hussain Hashim Dalal](/images/kitab/Hussain-Hashim-Dalal-crop.jpeg){: width="30%"}{: .align-left}
 Hussain Hashim Dalal was a research intern at the KITAB project in the Spring of 2024. He worked on digitizing texts using eScriptorium. He recently joined his alma mater, Aljamea-tus-Saifiyah, as a researcher where he focuses on developing a module about the advent of Islam in Africa, with particular attention to the East African coast and the critical role trade played in its spread.
